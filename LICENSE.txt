@@ -1,0 +1,43 @@
+Chameleon Binary License (v1.0)
+Copyright © [Quentin Altemose], [2025]
+
+This software, referred to as “Chameleon” (“the Software”), is provided in binary form and is the copyrighted work of [Quentin Altemose] (“the Author”).
+
+By downloading, installing, running, or otherwise using this Software, you agree to the following terms:
+
+1. LICENSE GRANT
+The Author grants you a limited, non-exclusive, non-transferable, royalty-free license to:
+- Use the Software for personal, academic, or internal organizational purposes
+- Distribute the unmodified binary to others for non-commercial purposes, provided this license is included in full and proper credit is given
+
+2. RESTRICTIONS
+You may **not**, under any circumstances:
+- Use the Software, in whole or in part, for commercial purposes without express written permission from the Author
+- Modify, reverse-engineer, decompile, disassemble, or attempt to extract the source code
+- Remove, alter, or obscure any copyright notices or identifying information
+- Use the Software in any way that could infringe on the Author’s intellectual property rights
+
+3. OWNERSHIP & CREDIT
+The Software is and shall remain the sole intellectual property of the Author. All rights not expressly granted herein are reserved.
+
+Proper credit must be given to the Author in all public use, including but not limited to:
+- Product documentation
+- Distribution sites
+- Application help menus or splash screens (where applicable)
+
+4. COMMERCIAL LICENSE
+If you wish to use the Software in a commercial context — including but not limited to embedding in a paid product, selling, sublicensing, or use within a commercial service — you must obtain a separate commercial license. Please contact:
+
+[Quentin Altemose]  
+[thewolpertingercompany@gmail.com]
+
+5. WARRANTY DISCLAIMER
+The Software is provided “as is” without warranty of any kind, express or implied. The Author is not liable for any damages arising from the use or misuse of the Software.
+
+6. TERMINATION
+This license is effective until terminated. It will terminate automatically if you breach any term of this license. Upon termination, you must cease all use and destroy all copies of the Software.
+
+---
+
+For more information or to obtain a commercial license, contact author at [thewolpertingercompany@gmail.com].
+
